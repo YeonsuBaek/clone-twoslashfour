@@ -8,17 +8,44 @@ a {
   text-decoration: none;
 }
 
-.header {
-  width: 100vw;
-  height: 100%;
+body {
+  position: relative;
+}
+
+/* 반응형 비주얼 유무 */
+.visually-hidden {
+  position: absolute !important;
+  width: 1px !important;
+  height: 1px !important;
+  padding: 0 !important;
+  margin: -1px !important;
+  overflow: hidden !important;
+  clip: rect(0, 0, 0, 0) !important;
+  white-space: nowrap !important;
+  border: 0 !important;
+}
+
+@media screen and (min-width: 780px) {
+  .mobile-only {
+    display: none !important;
+  }
+}
+
+@media screen and (max-width: 779px) {
+  .desktop-only {
+    display: none !important;
+  }
 }
 
 .event-banner {
+  position: fixed;
+  top: 0;
+  left: 0;
   display: inline-flex;
-  width: 100%;
-  height: 100%;
+  width: 100vw;
+  height: 32px;
+  padding: 8px 0;
   background-color: #000;
-  padding: 10px 0;
   overflow: hidden;
 }
 
@@ -37,5 +64,75 @@ a {
   }
   100% {
     transform: translateX(-100%);
+  }
+}
+
+.header {
+  position: fixed;
+  top: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100vw;
+  height: 48px;
+  padding: 0 12px;
+  background-color: #fff;
+}
+
+.header-menu {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  background-color: transparent;
+  border: 0;
+}
+.header-menu i {
+  color: #000;
+  font-size: 24px;
+}
+
+.logo {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.logo-button {
+  font-size: 16px;
+}
+
+.header-right-buttons {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+@media screen and (min-width: 780px) {
+  .header {
+    height: 80px;
+    padding: 0 40px;
+  }
+
+  .header-menu {
+    width: 40px;
+    height: 40px;
+  }
+  .header-menu i {
+    font-size: 40px;
+  }
+
+  .header-right-buttons {
+    gap: 16px;
+  }
+
+  .shop-button {
+    padding: 0 8px;
+    color: #000;
+    font-size: 20px;
+    font-weight: 600;
   }
 }
