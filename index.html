@@ -44,39 +44,57 @@
     </header>
     <aside class="menu">
       <ul class="menu-depth-1">
-        <li>
-          <button type="button" aria-controls="pannel-shop" aria-expanded="true">SHOP</button>
+        <li class="menu-depth-1-item">
+          <button class="menu-depth-1-button" type="button" aria-controls="pannel-shop" aria-expanded="true">
+            <span>SHOP</span>
+            <i class="menu-depth-1-button-icon ph-thin ph-caret-down"></i>
+          </button>
           <ul class="menu-depth-2" id="pannel-shop" role="region">
-            <li>
-              <a href="/">ALL</a>
+            <li class="menu-depth-2-item">
+              <a href="/" class="menu-depth-2-button">ALL</a>
             </li>
-            <li>
-              <button type="button" aria-controls="pannel-lip" aria-expanded="true">LIP</button>
+            <li class="menu-depth-2-item">
+              <button type="button" class="menu-depth-2-button" aria-controls="pannel-lip" aria-expanded="true">
+                <span>LIP</span>
+                <i class="menu-depth-2-button-icon ph-thin ph-plus"></i>
+              </button>
               <ul class="menu-depth-3" id="pannel-lip" role="region">
-                <li>
-                  <a href="/">전체</a>
+                <li class="menu-depth-3-item">
+                  <a href="/" class="menu-depth-3-button">전체</a>
                 </li>
-                <li>
-                  <a href="/">글레이즈 립 체인저</a>
+                <li class="menu-depth-3-item">
+                  <a href="/" class="menu-depth-3-button">글레이즈 립 체인저</a>
                 </li>
               </ul>
             </li>
           </ul>
         </li>
-        <li><a href="/">TUTORIAL</a></li>
+        <li class="menu-depth-1-item"><a href="/" class="menu-depth-1-button">TUTORIAL</a></li>
       </ul>
-      <div class="search">
-        <div class="search-bar">
-          <input type="text" placeholder="SEARCH" />
-          <i class="ph-thin ph-magnifying-glass" aria-hidden></i>
+      <div class="menu-bottom">
+        <div class="search">
+          <input class="search-bar" type="text" placeholder="Search" />
+          <i class="search-icon ph-thin ph-magnifying-glass" aria-hidden></i>
+          <aside class="search-keywords">
+            <a href="/" class="search-keyword" aria-label="Search for '누 블랙'">누 블랙</a>
+            <a href="/" class="search-keyword" aria-label="Search for '하이라이터'">하이라이터</a>
+            <a href="/" class="search-keyword" aria-label="Search for '누 블랙'">누 블랙</a>
+            <a href="/" class="search-keyword" aria-label="Search for '하이라이터'">하이라이터</a>
+            <a href="/" class="search-keyword" aria-label="Search for '누 블랙'">누 블랙</a>
+            <a href="/" class="search-keyword" aria-label="Search for '하이라이터'">하이라이터</a>
+          </aside>
         </div>
-        <aside>
-          <a href="/" aria-label="Search for '누 블랙'">누 블랙</a>
-          <a href="/" aria-label="Search for '하이라이터'">하이라이터</a>
-        </aside>
+        <div class="menu-accounts">
+          <a href="/" class="menu-account"
+            ><i class="menu-account-icon ph-thin ph-user" aria-hidden></i
+            ><span class="menu-account-label">LOGIN</span></a
+          >
+          <a href="/" class="menu-account"
+            ><i class="menu-account-icon ph-thin ph-handbag" aria-hidden></i
+            ><span class="menu-account-label">CART (0)</span></a
+          >
+        </div>
       </div>
-      <a href="/"><i class="ph-thin ph-user" aria-hidden></i><span>LOGIN</span></a>
-      <a href="/"><i class="ph-thin ph-handbag" aria-hidden></i><span>CART (0)</span></a>
     </aside>
     <script src="./main.js"></script>
   </body>
